@@ -31,9 +31,9 @@ function CardText({ title, body, bodyClass = "" }: { title: string; body: string
 }
 
 const avatars = [
-  { src: "/images/CPGgYEBeFy4gDXe5dDzh1qjQG1w.png", bg: "#e0ac90", pos: "-left-0.5" },
-  { src: "/images/qCpU7HJtiveCC9wTFuh7L4wc8YM.png", bg: "#afdced", pos: "left-8" },
-  { src: "/images/Pm9TTOkN341IYtePLdPGmhG0E.png", bg: "#c6d0f7", pos: "left-16" },
+  { src: "/images/CPGgYEBeFy4gDXe5dDzh1qjQG1w.webp", bg: "#e0ac90", pos: "-left-0.5" },
+  { src: "/images/qCpU7HJtiveCC9wTFuh7L4wc8YM.webp", bg: "#afdced", pos: "left-8" },
+  { src: "/images/Pm9TTOkN341IYtePLdPGmhG0E.webp", bg: "#c6d0f7", pos: "left-16" },
 ];
 
 export function Services() {

@@ -7,9 +7,9 @@ import { ArrowRight } from "@/components/icons";
 import { HeroWaves } from "./hero-waves";
 
 const shape = (src: string) => ({ src, alt: "" });
-const SHAPE_3 = shape("/images/Es0UNVEZFUO6pTmc3NI38eovew.png");
-const SHAPE_2 = shape("/images/Tq3lgO9Qy66CFuDaYW99KQ5xoLM.png");
-const SHAPE_1 = shape("/images/LFAxsa4CpX7e4qBI72ijOV2sHg.png");
+const SHAPE_3 = shape("/images/Es0UNVEZFUO6pTmc3NI38eovew.webp");
+const SHAPE_2 = shape("/images/Tq3lgO9Qy66CFuDaYW99KQ5xoLM.webp");
+const SHAPE_1 = shape("/images/LFAxsa4CpX7e4qBI72ijOV2sHg.webp");
 
 function ShapeImage({ image, width, height, priority = false }: { image: ReturnType<typeof shape>; width: number; height: number; priority?: boolean }) {
   return (

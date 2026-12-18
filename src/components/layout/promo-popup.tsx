@@ -16,7 +16,7 @@ export function PromoPopup() {
     <div className="group fixed right-[21px] bottom-[62px] z-40 h-[104px] w-[138px]">
       <div className="relative size-full overflow-clip rounded-[10px]">
         <Image
-          src="/images/vYf7Bp88A2oX0r0rBYroXDxsSI.jpg"
+          src="/images/vYf7Bp88A2oX0r0rBYroXDxsSI.webp"
           alt="Nivora template preview"
           width={138}
           height={104}

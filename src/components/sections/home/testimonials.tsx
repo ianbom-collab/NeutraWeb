@@ -8,17 +8,17 @@ import { Marquee } from "@/components/motion/marquee";
 
 const reviews = [
   {
-    avatar: "/images/CPGgYEBeFy4gDXe5dDzh1qjQG1w.png",
+    avatar: "/images/CPGgYEBeFy4gDXe5dDzh1qjQG1w.webp",
     avatarBg: "#d0dfe6",
     quote: "LiniWeb mentransformasi website kami, tampilannya kini jauh lebih profesional dan menarik!",
   },
   {
-    avatar: "/images/XfjXHJ2H7SzzlzPr1bGFm1T9BpI.png",
+    avatar: "/images/XfjXHJ2H7SzzlzPr1bGFm1T9BpI.webp",
     avatarBg: "#ebee58",
     quote: "Hasil yang luar biasa! Interaksi pelanggan kami meningkat dua kali lipat berkat LiniWeb.",
   },
   {
-    avatar: "/images/qCpU7HJtiveCC9wTFuh7L4wc8YM.png",
+    avatar: "/images/qCpU7HJtiveCC9wTFuh7L4wc8YM.webp",
     avatarBg: "#d4e2e8",
     quote: "Desain intuitif dari LiniWeb membuat pembaruan digital bisnis kami berjalan sukses.",
   },

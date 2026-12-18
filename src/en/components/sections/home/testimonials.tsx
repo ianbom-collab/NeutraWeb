@@ -8,17 +8,17 @@ import { Marquee } from "@/components/motion/marquee";
 
 const reviews = [
   {
-    avatar: "/images/CPGgYEBeFy4gDXe5dDzh1qjQG1w.png",
+    avatar: "/images/CPGgYEBeFy4gDXe5dDzh1qjQG1w.webp",
     avatarBg: "#d0dfe6",
     quote: "LiniWeb transformed our website. It now looks much more professional and attractive!",
   },
   {
-    avatar: "/images/XfjXHJ2H7SzzlzPr1bGFm1T9BpI.png",
+    avatar: "/images/XfjXHJ2H7SzzlzPr1bGFm1T9BpI.webp",
     avatarBg: "#ebee58",
     quote: "Amazing results! Our customer engagement doubled thanks to LiniWeb.",
   },
   {
-    avatar: "/images/qCpU7HJtiveCC9wTFuh7L4wc8YM.png",
+    avatar: "/images/qCpU7HJtiveCC9wTFuh7L4wc8YM.webp",
     avatarBg: "#d4e2e8",
     quote: "LiniWeb’s intuitive design made our digital update a success.",
   },

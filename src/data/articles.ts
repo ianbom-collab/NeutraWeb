@@ -20,8 +20,8 @@ export const articles: Article[] = [
     category: "Strategi Bisnis",
     readTime: 4,
     date: "2 Nov 2026",
-    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.png",
-    image: "/images/articles/article-1.jpg",
+    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.webp",
+    image: "/images/articles/article-1.webp",
     excerpt: "Di era digital, website bukan lagi sekadar pelengkap, melainkan etalase utama yang menentukan kepercayaan calon pelanggan terhadap bisnis Anda.",
     body: [
       {
@@ -61,8 +61,8 @@ export const articles: Article[] = [
     category: "Tips & Panduan",
     readTime: 5,
     date: "29 Okt 2026",
-    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.png",
-    image: "/images/articles/article-2.jpg",
+    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.webp",
+    image: "/images/articles/article-2.webp",
     excerpt: "Memilih mitra pengembang web memerlukan ketelitian agar hasil website sesuai visi bisnis, tepat waktu, dan memberikan return on investment optimal.",
     body: [
       {
@@ -102,8 +102,8 @@ export const articles: Article[] = [
     category: "Web Design",
     readTime: 4,
     date: "25 Okt 2026",
-    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.png",
-    image: "/images/articles/article-3.jpg",
+    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.webp",
+    image: "/images/articles/article-3.webp",
     excerpt: "Pahami perbedaan fungsi, struktur, dan target audiens dari masing-masing jenis website agar anggaran pengembangan Anda tepat sasaran.",
     body: [
       {
@@ -152,7 +152,7 @@ export const articles: Article[] = [
     readTime: 4,
     date: "21 Okt 2026",
     avatar: "/images/v9Uq1lUqZg61tJ253P5096o.png",
-    image: "/images/articles/article-4.jpg",
+    image: "/images/articles/article-4.webp",
     excerpt: "Lebih dari 70% lalu lintas web kini berasal dari perangkat seluler. Desain web responsif memastikan kenyamanan maksimal di layar ponsel maupun desktop.",
     body: [
       {
@@ -188,8 +188,8 @@ export const articles: Article[] = [
     category: "Teknologi & SEO",
     readTime: 5,
     date: "18 Okt 2026",
-    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.png",
-    image: "/images/articles/article-5.jpg",
+    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.webp",
+    image: "/images/articles/article-5.webp",
     excerpt: "Kecepatan akses adalah kunci pengalaman pengguna dan konversi. Pelajari teknik penting meningkatkan loading time website Anda.",
     body: [
       {
@@ -225,8 +225,8 @@ export const articles: Article[] = [
     category: "E-Commerce",
     readTime: 6,
     date: "14 Okt 2026",
-    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.png",
-    image: "/images/articles/article-6.jpg",
+    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.webp",
+    image: "/images/articles/article-6.webp",
     excerpt: "Membangun toko online sukses bukan hanya soal memajang produk, tetapi menghadirkan pengalaman belanja yang cepat, aman, dan tanpa hambatan.",
     body: [
       {
@@ -263,7 +263,7 @@ export const articles: Article[] = [
     readTime: 5,
     date: "10 Okt 2026",
     avatar: "/images/v9Uq1lUqZg61tJ253P5096o.png",
-    image: "/images/articles/article-7.jpg",
+    image: "/images/articles/article-7.webp",
     excerpt: "Struktur website yang ramah mesin pencari sejak hari pertama peluncuran akan mendatangkan calon pelanggan organik secara berkelanjutan.",
     body: [
       {
@@ -299,8 +299,8 @@ export const articles: Article[] = [
     category: "Tips & Panduan",
     readTime: 4,
     date: "6 Okt 2026",
-    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.png",
-    image: "/images/articles/article-8.jpg",
+    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.webp",
+    image: "/images/articles/article-8.webp",
     excerpt: "Nama domain adalah alamat identitas bisnis Anda, sedangkan hosting adalah rumahnya. Jangan salah menentukan fondasi dasar website Anda.",
     body: [
       {
@@ -336,8 +336,8 @@ export const articles: Article[] = [
     category: "Strategi Bisnis",
     readTime: 4,
     date: "2 Okt 2026",
-    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.png",
-    image: "/images/articles/article-9.jpg",
+    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.webp",
+    image: "/images/articles/article-9.webp",
     excerpt: "Website yang usang dapat menurunkan citra profesional perusahaan. Kenali tanda-tanda utama kapan website Anda perlu diperbarui.",
     body: [
       {
@@ -370,7 +370,7 @@ export const articles: Article[] = [
     readTime: 5,
     date: "28 Sep 2026",
     avatar: "/images/v9Uq1lUqZg61tJ253P5096o.png",
-    image: "/images/articles/article-10.jpg",
+    image: "/images/articles/article-10.webp",
     excerpt: "Keamanan website bukan hanya soal melindungi data perusahaan, tetapi juga menjaga kepercayaan data privasi pelanggan Anda.",
     body: [
       {
@@ -406,8 +406,8 @@ export const articles: Article[] = [
     category: "Keamanan & Maintenance",
     readTime: 4,
     date: "24 Sep 2026",
-    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.png",
-    image: "/images/articles/article-11.jpg",
+    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.webp",
+    image: "/images/articles/article-11.webp",
     excerpt: "Website yang sukses membutuhkan perawatan rutin agar tetap aman, cepat, dan selalu menyajikan informasi terkini bagi pelanggan.",
     body: [
       {
@@ -443,8 +443,8 @@ export const articles: Article[] = [
     category: "Web Design",
     readTime: 5,
     date: "20 Sep 2026",
-    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.png",
-    image: "/images/articles/article-12.jpg",
+    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.webp",
+    image: "/images/articles/article-12.webp",
     excerpt: "Pelajari formula struktur landing page yang terbukti memikat perhatian pengunjung dan mendorong mereka mengambil tindakan pembelian.",
     body: [
       {

@@ -20,8 +20,8 @@ export const articles: Article[] = [
     category: "Business Strategy",
     readTime: 4,
     date: "2 Nov 2026",
-    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.png",
-    image: "/images/articles/article-1.jpg",
+    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.webp",
+    image: "/images/articles/article-1.webp",
     excerpt: "In the digital era, websites are no longer just a complement, but rather the main showcase that determines potential customers' trust in your business.",
     body: [
       {
@@ -61,8 +61,8 @@ export const articles: Article[] = [
     category: "Tips & Guides",
     readTime: 5,
     date: "29 Oct 2026",
-    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.png",
-    image: "/images/articles/article-2.jpg",
+    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.webp",
+    image: "/images/articles/article-2.webp",
     excerpt: "Choosing a web development partner requires precision so that the website results match the business vision, are on time, and provide optimal return on investment.",
     body: [
       {
@@ -102,8 +102,8 @@ export const articles: Article[] = [
     category: "Web Design",
     readTime: 4,
     date: "25 Oct 2026",
-    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.png",
-    image: "/images/articles/article-3.jpg",
+    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.webp",
+    image: "/images/articles/article-3.webp",
     excerpt: "Understand the differences in function, structure and target audience of each type of website so that your development budget is right on target.",
     body: [
       {
@@ -152,7 +152,7 @@ export const articles: Article[] = [
     readTime: 4,
     date: "21 Oct 2026",
     avatar: "/images/v9Uq1lUqZg61tJ253P5096o.png",
-    image: "/images/articles/article-4.jpg",
+    image: "/images/articles/article-4.webp",
     excerpt: "More than 70% of web traffic now comes from mobile devices. Responsive web design ensures maximum comfort on both mobile and desktop screens.",
     body: [
       {
@@ -188,8 +188,8 @@ export const articles: Article[] = [
     category: "Technology & SEO",
     readTime: 5,
     date: "18 Oct 2026",
-    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.png",
-    image: "/images/articles/article-5.jpg",
+    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.webp",
+    image: "/images/articles/article-5.webp",
     excerpt: "Access speed is key to user experience and conversion. Learn important techniques to increase your website loading time.",
     body: [
       {
@@ -225,8 +225,8 @@ export const articles: Article[] = [
     category: "E-Commerce",
     readTime: 6,
     date: "14 Oct 2026",
-    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.png",
-    image: "/images/articles/article-6.jpg",
+    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.webp",
+    image: "/images/articles/article-6.webp",
     excerpt: "Building a successful online store is not just about displaying products, but providing a fast, secure and seamless shopping experience.",
     body: [
       {
@@ -263,7 +263,7 @@ export const articles: Article[] = [
     readTime: 5,
     date: "10 Oct 2026",
     avatar: "/images/v9Uq1lUqZg61tJ253P5096o.png",
-    image: "/images/articles/article-7.jpg",
+    image: "/images/articles/article-7.webp",
     excerpt: "A website structure that is search engine friendly from the first day of launch will bring in potential organic customers on an ongoing basis.",
     body: [
       {
@@ -299,8 +299,8 @@ export const articles: Article[] = [
     category: "Tips & Guides",
     readTime: 4,
     date: "6 Oct 2026",
-    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.png",
-    image: "/images/articles/article-8.jpg",
+    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.webp",
+    image: "/images/articles/article-8.webp",
     excerpt: "The domain name is the identity address of your business, while the hosting is the home. Don't make a mistake in determining the basic foundation of your website.",
     body: [
       {
@@ -336,8 +336,8 @@ export const articles: Article[] = [
     category: "Business Strategy",
     readTime: 4,
     date: "2 Oct 2026",
-    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.png",
-    image: "/images/articles/article-9.jpg",
+    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.webp",
+    image: "/images/articles/article-9.webp",
     excerpt: "An outdated website can reduce a company's professional image. Recognize the main signs when your website needs updating.",
     body: [
       {
@@ -370,7 +370,7 @@ export const articles: Article[] = [
     readTime: 5,
     date: "28 Sep 2026",
     avatar: "/images/v9Uq1lUqZg61tJ253P5096o.png",
-    image: "/images/articles/article-10.jpg",
+    image: "/images/articles/article-10.webp",
     excerpt: "Website security is not only about protecting company data, but also maintaining the trust of your customers' privacy data.",
     body: [
       {
@@ -406,8 +406,8 @@ export const articles: Article[] = [
     category: "Security & Maintenance",
     readTime: 4,
     date: "24 Sep 2026",
-    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.png",
-    image: "/images/articles/article-11.jpg",
+    avatar: "/images/cfae5rVbOPJ9IKMr5XZltSR4.webp",
+    image: "/images/articles/article-11.webp",
     excerpt: "A successful website requires regular maintenance to keep it secure, fast, and always provide the most up-to-date information for customers.",
     body: [
       {
@@ -443,8 +443,8 @@ export const articles: Article[] = [
     category: "Web Design",
     readTime: 5,
     date: "20 Sep 2026",
-    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.png",
-    image: "/images/articles/article-12.jpg",
+    avatar: "/images/t5uzwsiwsFXTYFR0OZYCfVZEw.webp",
+    image: "/images/articles/article-12.webp",
     excerpt: "Learn landing page structure formulas that are proven to capture visitors' attention and encourage them to take purchasing action.",
     body: [
       {
